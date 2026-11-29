@@ -227,6 +227,23 @@
 
 
   @media (prefers-reduced-motion:reduce){ *{ transition:none !important; } }
+
+  /* tema baru */
+  :root{--bg:#1E1F22;--panel:#2A2B2F;--ink:#EDEAE3;--ink-muted:#B8B4AC;--pink:#C3AEE0;--purple:#C3AEE0;--line:#3A3B40;--blood:#EDEAE3;--pink-pastel:#C3AEE0;}
+  .glow{display:none;}
+  nav{background:var(--bg);backdrop-filter:none;}
+  .wrap,.navrow{max-width:960px;}
+  .hero h1{font-style:normal;font-weight:600;color:var(--ink);}
+  .hero .tagline{font-weight:400;}
+  .cv-btn{border-radius:6px;}
+  .cv-btn-primary{color:#1E1F22;}
+  .cv-btn-primary:hover{background:var(--pink);color:#1E1F22;opacity:.9;}
+  .lanyard-card,.lanyard-clip,.shot-gallery img,.toto-photos img,.toto-photos a.pdf-thumb,.cert-thumb{box-shadow:none;}
+  .lanyard-card{border:1px solid var(--line);}
+  .lanyard-name{color:#222;}
+  .tag-wrap{display:block;font-size:14.5px;color:var(--ink-muted);}
+  .tag-wrap span{background:none;padding:0;border-radius:0;font-size:inherit;}
+  .tag-wrap span:not(:last-child)::after{content:" · ";}
 </style>
 </head>
 <body>
@@ -251,8 +268,8 @@
   <header class="hero">
     <div class="hero-grid">
       <div>
-        <h1>Wahyuni Septianingsih</h1>
-        <p class="tagline">Fresh graduate S1 Informatika Universitas Amikom Purwokerto dengan pengalaman dalam penelitian ilmiah, pengelolaan dan analisis data, administrasi, serta pengembangan sistem informasi berbasis web. Penulis pertama pada dua artikel jurnal ilmiah Sinta 3. Teliti, sistematis, dan komunikatif; siap berkontribusi pada bidang pengelolaan data, administrasi informatika, sistem informasi, maupun IT Support.</p>
+        <h1>Wahyuni Septianingsih, S.Kom.</h1>
+        <p class="tagline">Lulusan S1 Informatika Universitas Amikom Purwokerto dengan dasar di sistem informasi, basis data (SQL, MySQL, PostgreSQL), administrasi jaringan, dan Linux (RH124). Membangun empat aplikasi web berbasis database dengan React, Node.js/Express, dan REST API, termasuk sistem komplain dan manajemen aset dengan role-based access. Terbiasa menguji sistem, melakukan troubleshooting, dan menyusun dokumentasi teknis. Penulis pertama dua artikel jurnal SINTA 3. Siap berkontribusi di application support, implementasi sistem, pengelolaan data, dan pengembangan web.</p>
       </div>
       <div class="hero-side">
       <div class="lanyard-wrap" id="lanyardWrap">
